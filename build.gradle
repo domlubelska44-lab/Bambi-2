@@ -1,3 +1,13 @@
-plugins {
-    id 'com.android.application' version '8.7.3' apply false
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'pl.bambi.adventure'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'pl.bambi.adventure'
+        minSdk 23
+        targetSdk 35
+        versionCode 4
+        versionName '0.4'
+    }
 }
